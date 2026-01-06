@@ -1,0 +1,35 @@
+# Database files
+*.sql
+*.db
+*.sqlite
+
+# XAMPP files
+/xampp/
+/config/database.php
+
+# Uploaded files
+/uploads/
+!uploads/.htaccess
+
+# Log files
+*.log
+error_log
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+
+# IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment files
+.env
+*.env
+config.local.php
