@@ -50,7 +50,7 @@ $orders = $stmt->fetchAll(PDO::FETCH_ASSOC);
             <div class="flex justify-between items-center">
                 <div class="flex items-center">
                     <i class="fas fa-store text-2xl text-purple-600 mr-2"></i>
-                    <a href="index.php" class="text-2xl font-bold text-gray-800">Toko<span class="text-purple-600">Online</span></a>
+                    <a href="index.php" class="text-2xl font-bold text-gray-800">Wadah<span class="text-purple-600">Julak</span></a>
                 </div>
                 <div class="flex items-center space-x-6">
                     <a href="products.php" class="text-gray-700 hover:text-purple-600 font-medium">

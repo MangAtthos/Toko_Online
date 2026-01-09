@@ -82,39 +82,43 @@ foreach ($cart_items as $item) {
     </style>
 </head>
 <body class="bg-gray-50">
-    <!-- Navbar -->
-    <nav class="bg-white shadow-lg sticky top-0 z-50">
-        <div class="container mx-auto px-4 py-3">
-            <div class="flex justify-between items-center">
+   <!-- NAVBAR PADA cart.php -->
+<!-- Ganti bagian navbar dengan ini: -->
+<nav class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-store text-2xl text-purple-600 mr-2"></i>
+                <a href="index.php" class="text-2xl font-bold text-gray-800">Wadah<span class="text-purple-600">Julak</span></a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <a href="products.php" class="text-gray-700 hover:text-purple-600 font-medium">
+                    <i class="fas fa-shopping-bag mr-1"></i> Belanja
+                </a>
+                <a href="cart.php" class="text-purple-600 font-medium relative">
+                    <i class="fas fa-heart mr-1"></i> Keranjang
+                    <?php if(count($cart_items) > 0): ?>
+                    <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
+                        <?php echo count($cart_items); ?>
+                    </span>
+                    <?php endif; ?>
+                </a>
+                <a href="orders.php" class="text-gray-700 hover:text-purple-600 font-medium">
+                    <i class="fas fa-clipboard-list mr-1"></i> Pesanan
+                </a>
                 <div class="flex items-center">
-                    <i class="fas fa-store text-2xl text-purple-600 mr-2"></i>
-                    <a href="index.php" class="text-2xl font-bold text-gray-800">Toko<span class="text-purple-600">Online</span></a>
-                </div>
-                <div class="flex items-center space-x-6">
-                    <a href="products.php" class="text-gray-700 hover:text-purple-600 font-medium">
-                        <i class="fas fa-shopping-bag mr-1"></i> Belanja
-                    </a>
-                    <a href="cart.php" class="text-purple-600 font-medium relative">
-                        <i class="fas fa-heart text-xl"></i>
-                        <?php if(count($cart_items) > 0): ?>
-                        <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">
-                            <?php echo count($cart_items); ?>
-                        </span>
-                        <?php endif; ?>
-                    </a>
-                    <div class="flex items-center">
-                        <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-2">
-                            <i class="fas fa-user text-purple-600"></i>
-                        </div>
-                        <span class="font-medium"><?php echo htmlspecialchars($_SESSION['username']); ?></span>
+                    <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-2">
+                        <i class="fas fa-user text-purple-600"></i>
                     </div>
-                    <a href="logout.php" class="bg-gray-100 text-gray-700 px-4 py-2 rounded-lg font-medium hover:bg-gray-200 transition duration-300">
-                        <i class="fas fa-sign-out-alt mr-1"></i> Keluar
-                    </a>
+                    <span class="font-medium"><?php echo htmlspecialchars($_SESSION['username']); ?></span>
                 </div>
+                <a href="logout.php" class="bg-gray-100 text-gray-700 px-4 py-2 rounded-lg font-medium hover:bg-gray-200 transition duration-300">
+                    <i class="fas fa-sign-out-alt mr-1"></i> Keluar
+                </a>
             </div>
         </div>
-    </nav>
+    </div>
+</nav>
 
     <!-- Popup Message -->
     <?php if(isset($_SESSION['popup_message'])): ?>

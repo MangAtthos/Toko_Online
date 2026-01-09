@@ -88,7 +88,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST' && isset($_FILES['payment_proof'])) {
             <div class="flex justify-between items-center">
                 <div class="flex items-center">
                     <i class="fas fa-store text-2xl text-purple-600 mr-2"></i>
-                    <a href="index.php" class="text-2xl font-bold text-gray-800">Toko<span class="text-purple-600">Online</span></a>
+                    <a href="index.php" class="text-2xl font-bold text-gray-800">Wadah<span class="text-purple-600">Julak</span></a>
                 </div>
                 <div class="flex items-center space-x-4">
                     <a href="orders.php" class="text-gray-700 hover:text-purple-600 font-medium">Pesanan Saya</a>

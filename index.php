@@ -11,7 +11,7 @@ $featured_products = $stmt->fetchAll(PDO::FETCH_ASSOC);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Toko Online Modern - Beranda</title>
+    <title>WadahJulak - Beranda</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
@@ -37,7 +37,7 @@ $featured_products = $stmt->fetchAll(PDO::FETCH_ASSOC);
             <div class="flex justify-between items-center">
                 <div class="flex items-center">
                     <i class="fas fa-store text-2xl text-purple-600 mr-2"></i>
-                    <a href="index.php" class="text-2xl font-bold text-gray-800">Toko<span class="text-purple-600">Online</span></a>
+                    <a href="index.php" class="text-2xl font-bold text-gray-800">Wadah<span class="text-purple-600">Julak</span></a>
                 </div>
                 <div class="flex items-center space-x-4">
                     <a href="login.php" class="text-gray-700 hover:text-purple-600 font-medium">Masuk</a>
@@ -132,12 +132,12 @@ $featured_products = $stmt->fetchAll(PDO::FETCH_ASSOC);
                 <div class="mb-6 md:mb-0">
                     <div class="flex items-center">
                         <i class="fas fa-store text-2xl text-purple-400 mr-2"></i>
-                        <a href="index.php" class="text-2xl font-bold">Toko<span class="text-purple-400">Online</span></a>
+                        <a href="index.php" class="text-2xl font-bold">Wadah<span class="text-purple-400">Julak</span></a>
                     </div>
                     <p class="mt-2 text-gray-400">Belanja mudah, aman, dan terpercaya.</p>
                 </div>
                 <div class="text-center md:text-right">
-                    <p class="text-gray-400">© 2023 TokoOnline. All rights reserved.</p>
+                    <p class="text-gray-400">© 2026 WadahJulak.com All rights reserved.</p>
                     <div class="flex justify-center md:justify-end space-x-4 mt-4">
                         <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-facebook text-xl"></i></a>
                         <a href="#" class="text-gray-400 hover:text-white"><i class="fab fa-instagram text-xl"></i></a>
