@@ -1,5 +1,5 @@
 <?php
-require_once 'config/database.php';
+require_once __DIR__ . '/../config/database.php';
 
 $error = '';
 $success = '';
@@ -28,7 +28,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         // Redirect berdasarkan role
         if ($user['role'] == 'admin') {
             echo "<script>console.log('Redirecting to admin dashboard...');</script>";
-            header("Location: admin/dashboard.php");
+            header("Location: ../admin/dashboard.php");
             exit();
         } else {
             echo "<script>console.log('Redirecting to products...');</script>";

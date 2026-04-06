@@ -1,5 +1,5 @@
 <?php
-require_once '../config/database.php';
+require_once __DIR__ . '/../config/database.php';
 
 // Periksa login dan role admin
 if (!isset($_SESSION['user_id']) || $_SESSION['role'] != 'admin') {
@@ -70,7 +70,7 @@ $recent_orders = $stmt->fetchAll(PDO::FETCH_ASSOC);
                     <i class="fas fa-users"></i>
                     <span>Pengguna</span>
                 </a>
-                <a href="../logout.php" class="flex items-center space-x-3 py-3 px-4 hover:bg-white hover:bg-opacity-20 rounded-lg transition duration-300">
+                <a href="/toko_online/public/logout.php" class="flex items-center space-x-3 py-3 px-4 hover:bg-white hover:bg-opacity-20 rounded-lg transition duration-300">
                     <i class="fas fa-sign-out-alt"></i>
                     <span>Keluar</span>
                 </a>

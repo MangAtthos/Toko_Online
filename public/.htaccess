@@ -1,0 +1,11 @@
+# ================================
+# .htaccess untuk folder public/
+# ================================
+
+RewriteEngine On
+
+# Pastikan semua request yang bukan file/folder nyata
+# diarahkan ke index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^ index.php [L,QSA]
